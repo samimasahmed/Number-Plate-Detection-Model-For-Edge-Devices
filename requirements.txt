@@ -1,0 +1,5 @@
+onnxruntime==1.18.1
+opencv-python-headless==4.10.0.84
+rapidocr-onnxruntime==1.4.4
+numpy==1.26.4
+psutil==6.0.0
